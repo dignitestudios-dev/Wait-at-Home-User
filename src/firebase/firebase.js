@@ -6,12 +6,12 @@ import { getMessaging } from "firebase/messaging";
 
 const firebaseConfig = {
   apiKey: import.meta.env.VITE_APP_FIREBASE_KEY,
-  authDomain: "workathome-39c21.firebaseapp.com",
-  projectId: "workathome-39c21",
-  storageBucket: "workathome-39c21.firebasestorage.app",
-  messagingSenderId: "172347672770",
-  appId: "1:172347672770:web:c66cf535dd1e41424f135b",
-  measurementId: "G-L78ZKFMVPD",
+  authDomain: import.meta.env.VITE_APP_FIREBASE_AUTH_DOMAIN,
+  projectId: import.meta.env.VITE_APP_FIREBASE_PROJECT_ID,
+  storageBucket: import.meta.env.VITE_APP_FIREBASE_STORAGE_BUCKET,
+  messagingSenderId: import.meta.env.VITE_APP_FIREBASE_MESSAGING_SENDER_ID,
+  appId: import.meta.env.VITE_APP_FIREBASE_APP_ID,
+  measurementId: import.meta.env.VITE_APP_FIREBASE_MEASUREMENT_ID,
 };
 
 const app = initializeApp(firebaseConfig);
