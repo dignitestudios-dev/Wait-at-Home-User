@@ -77,8 +77,8 @@ const VerifyPhone = ({
     setLoading(true);
     try {
       let obj = {
-        email: userData?.email,
-        phone: true,
+        phone: userData?.phone,
+        // phone: true,
         otp: getOtpValue(),
       };
 
@@ -137,9 +137,9 @@ const VerifyPhone = ({
   const handleResendOtp = async () => {
     try {
       setResendLoading(true);
-      let obj = { email: userData?.email };
+      let obj = { phone: newphone || userData?.phone };
 
-      const response = await axios.post("/auth/request-email-otp", obj);
+      const response = await axios.post("/auth/request-phone-otp", obj);
 
       if (response.status === 200) {
         SuccessToast(response?.data?.message);

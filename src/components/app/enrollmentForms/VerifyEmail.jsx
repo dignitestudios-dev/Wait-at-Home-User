@@ -78,6 +78,16 @@ const VerifyEmail = ({
         SuccessToast("Email Otp Verified Successfully");
         Auth({ ...userData, email: newEmail });
 
+        try {
+          await axios.post("/auth/request-phone-otp", {
+            phone: userData?.phone,
+          });
+        } catch (phoneErr) {
+          ErrorToast(
+            phoneErr?.response?.data?.message || "Failed to send phone OTP"
+          );
+        }
+
         setVerifyPhonelModal(true);
         onClose();
       }

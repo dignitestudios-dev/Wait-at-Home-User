@@ -125,7 +125,7 @@ const OtpForgot = () => {
 
         <div className="text-center mb-6 ">
           <h2 className="text-[18px] sm:text-[28px] lg:text-[18px] font-[600] text-[#1F1F1F]">
-            Please enter the one time code sent to your <span className="text-gray-400">leo@gmail.com</span>
+            Please enter the one time code sent to your <span className="text-gray-400">{email}</span>
           </h2>
           {/* <p className="text-[#565656] text-[14px] font-[400] mt-1">
             Please enter the one time code sent to your leo@gmail.com
