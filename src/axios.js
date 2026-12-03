@@ -5,7 +5,9 @@ import FingerprintJS from "@fingerprintjs/fingerprintjs";
 
 // export const baseUrl = "https://0jxxmx1m-3060.inc1.devtunnels.ms";
 // export const baseUrl = "http://192.168.9.15:3060";
-export const baseUrl = "https://api.palmerandriley.com/";
+// export const baseUrl = "https://api.palmerandriley.com/";
+export const baseUrl = import.meta.env.VITE_APP_BASE_URL;;
+
 // export const baseUrl = "https://155e-45-199-187-86.ngrok-free.app";
 
 async function getDeviceFingerprint() {
